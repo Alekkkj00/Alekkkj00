@@ -1,13 +1,12 @@
 # Alexsander Gabriel
 
-**Desenvolvimento web · Técnico em Desenvolvimento de Sistemas em formação**  
-Surubim, Pernambuco
+**Desenvolvimento web** · Surubim, Pernambuco
 
-Desenvolvo interfaces web e integro telas a APIs. Atualmente, atuo como bolsista no ERP-Goia, onde trabalho com React, Next.js e TypeScript em funcionalidades de gestão e produção.
+Sou estudante de Desenvolvimento de Sistemas e bolsista no ERP-Goia. Desenvolvo interfaces web e integro telas a APIs com React, Next.js e TypeScript.
 
 ## [ERP-Goia](https://github.com/arthur-manoel/ERP-Goia)
 
-O ERP-Goia é um sistema de gestão empresarial com módulos de produtos, estoque, compras e produção.
+Sistema de gestão empresarial com módulos de produtos, estoque, compras e produção.
 
 ### Minhas contribuições
 
@@ -29,7 +28,7 @@ Também escrevo testes automatizados e documento contratos de API. Valido as int
 
 ## Tecnologias
 
-![HTML](https://img.shields.io/badge/HTML5-334155?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-334155?style=flat-square&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-334155?style=flat-square&logo=nextdotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white)
+`HTML` `CSS` `JavaScript` `TypeScript` `React` `Next.js` `Python`
 
 ## Formação
 
